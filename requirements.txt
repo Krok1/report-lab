@@ -1,0 +1,13 @@
+# TLS Homework Checker - dodatki opcjonalne
+#
+# This tool is designed to work with Python 3.10+ standard library only.
+# No mandatory dependencies required.
+#
+# Optional dependencies for enhanced functionality:
+
+# PDF generation (Python-based, if wkhtmltopdf not available)
+# reportlab>=3.6.0
+
+# Development and testing
+# pytest>=7.0.0
+# pytest-cov>=4.0.0

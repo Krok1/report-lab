@@ -1,0 +1,8 @@
+{
+  "targets": [
+    "example.com:443",
+    "www.google.com:443",
+    "github.com:443"
+  ],
+  "timeout_sec": 6
+}

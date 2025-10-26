@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TLS Homework Checker Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .meta {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .summary {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+        }
+
+        .summary p {
+            margin: 5px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 13px;
+        }
+
+        th {
+            background: #34495e;
+            color: white;
+            padding: 12px 8px;
+            text-align: left;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .cipher, .issuer, .sig-alg {
+            font-family: "Courier New", monospace;
+            font-size: 11px;
+        }
+
+        .notes {
+            font-size: 11px;
+            color: #e74c3c;
+        }
+
+        .bool-yes {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .bool-no {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        .grade {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: white;
+            min-width: 40px;
+            text-align: center;
+        }
+
+        .days-ok {
+            color: #27ae60;
+        }
+
+        .days-warning {
+            color: #f39c12;
+            font-weight: bold;
+        }
+
+        .days-critical {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        .legend {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 30px;
+        }
+
+        .legend h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+
+        .legend ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .legend li {
+            margin: 8px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .legend li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 11px;
+            }
+
+            th, td {
+                padding: 6px 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TLS Homework Checker Report</h1>
+        <p class="meta">Generated: 2025-10-26 20:53:13</p>
+
+        <div class="summary">
+            <p><strong>Total Hosts Scanned:</strong> 3</p>
+            <p><strong>Grades:</strong>
+                A: 3,
+                B: 0,
+                C: 0,
+                D: 0,
+                F: 0
+            </p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Host</th>
+                    <th>Port</th>
+                    <th>TLS 1.3</th>
+                    <th>TLS 1.2</th>
+                    <th>Cipher (1.3)</th>
+                    <th>Days Left</th>
+                    <th>Subject CN</th>
+                    <th>Issuer</th>
+                    <th>SAN</th>
+                    <th>Key Bits</th>
+                    <th>Sig Alg</th>
+                    <th>Grade</th>
+                    <th>Score</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td>example.com</td>
+            <td>443</td>
+            <td><span class="bool-yes">✓</span></td>
+            <td><span class="bool-yes">✓</span></td>
+            <td class="cipher">TLS_AES_256_GCM_SHA384</td>
+            <td>unknown</td>
+            <td>unknown</td>
+            <td class="issuer">unknown</td>
+            <td></td>
+            <td>unknown</td>
+            <td class="sig-alg">unknown</td>
+            <td><span class="grade grade-A" style="background-color: #27ae60;">A</span></td>
+            <td>100</td>
+            <td class="notes"></td>
+        </tr>
+        
+        <tr>
+            <td>www.google.com</td>
+            <td>443</td>
+            <td><span class="bool-yes">✓</span></td>
+            <td><span class="bool-yes">✓</span></td>
+            <td class="cipher">TLS_AES_256_GCM_SHA384</td>
+            <td>unknown</td>
+            <td>unknown</td>
+            <td class="issuer">unknown</td>
+            <td></td>
+            <td>unknown</td>
+            <td class="sig-alg">unknown</td>
+            <td><span class="grade grade-A" style="background-color: #27ae60;">A</span></td>
+            <td>100</td>
+            <td class="notes"></td>
+        </tr>
+        
+        <tr>
+            <td>github.com</td>
+            <td>443</td>
+            <td><span class="bool-yes">✓</span></td>
+            <td><span class="bool-yes">✓</span></td>
+            <td class="cipher">TLS_AES_128_GCM_SHA256</td>
+            <td>unknown</td>
+            <td>unknown</td>
+            <td class="issuer">unknown</td>
+            <td></td>
+            <td>unknown</td>
+            <td class="sig-alg">unknown</td>
+            <td><span class="grade grade-A" style="background-color: #27ae60;">A</span></td>
+            <td>100</td>
+            <td class="notes"></td>
+        </tr>
+        
+            </tbody>
+        </table>
+
+        <div class="legend">
+            <h3>Grading Rules</h3>
+            <ul>
+                <li>Starting score: 100 points</li>
+                <li><strong>-40 points:</strong> No TLS 1.3 support</li>
+                <li><strong>-20 points:</strong> No TLS 1.2 support</li>
+                <li><strong>-50 points:</strong> Certificate expires in ≤ 14 days</li>
+                <li><strong>-20 points:</strong> Certificate expires in ≤ 30 days (but > 14)</li>
+                <li><strong>-20 points:</strong> Weak signature algorithm (SHA1/MD5)</li>
+                <li><strong>-20 points:</strong> Weak key length (&lt; 2048 bits RSA or &lt; 256 bits EC)</li>
+            </ul>
+            <br>
+            <p><strong>Grade Scale:</strong> A ≥ 90 | B: 80-89 | C: 70-79 | D: 60-69 | F &lt; 60</p>
+        </div>
+    </div>
+</body>
+</html>
