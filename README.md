@@ -1,12 +1,11 @@
 # TLS Homework Checker
 
-To jest moj projekt semestralny z laboratorium "Applied Cryptography". Chcialem zrozumiec krok po kroku handshake TLS i sposob pobierania certyfikatow bez korzystania z duzych gotowych narzedzi. Kod powstal z notatek z wykladow, dokumentacji i wielu prob i bledow, wiec nie traktuj go jako produkcyjnego rozwiazania.
+Projekt z laboratorium "Applied Cryptography". Chcialem zrozumiec krok po kroku handshake TLS i sposob pobierania certyfikatow bez korzystania z duzych gotowych narzedzi. Kod powstal z notatek z wykladow, dokumentacji i wielu prob i bledow, wiec nie traktuj go jako produkcyjnego rozwiazania.
 
 ## Dlaczego to napisalem
 
 - Musialem pokazac skrypt, ktory laczy sie z serwerami HTTPS i ocenia ich konfiguracje.
 - Chcialem po cwiczyc parsowanie certyfikatow i proste punktowanie wynikow.
-- Kolega z labu potrzebowal HTML do finalnego raportu, wiec dopisalem prosta generacje tabeli.
 
 ## Co obecnie dziala
 
