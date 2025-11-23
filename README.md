@@ -75,6 +75,6 @@ Po wiecej szczegolow o strukturze zajrzyj do `PROJECT_STRUCTURE.md` (to wlasciwi
 
 ## Licencja i podziekowania
 
-Licencja MIT, bo wiekszosc grupy taka wybrala i daje spora swobode. Jesli rozbudujesz projekt, wspomnij prosze oryginal, ale nie mam wymagan.
+Licencja MIT. Jesli rozbudujesz projekt, wspomnij prosze oryginal, ale nie mam wymagan.
 
 Powodzenia! Jesli cos sie posypie, pewnie testowalem wszystko noc przed oddaniem.
